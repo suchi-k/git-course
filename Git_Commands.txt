@@ -1,0 +1,52 @@
+git init --> to create local repo, .git folder is created
+git remote add origin <gitrepositorylink> --> choose the github repo
+git remote -v --> shows the git remote repo added
+git add . --> add all files and folders in cwd to staging area
+git commit -m "Comments" --> staging area to local repo
+git push origin master --> push to remote repo to particular branch/
+
+#--- In case if we get  {See the 'Note about fast-forwards' in 'git push --help' for details. } error
+Follow below commands:
+git init
+git remote add origin https://gitlab.com/crew-chief-systems/bot
+git remote -v (for checking current repository)
+git add -A(add all files)
+git commit -m 'Added my project'
+git pull --rebase origin master
+git push  origin master
+
+#--- Or Else simply use one command
+git push -f origin <master>
+
+#--- logs in oneline
+git log --pretty=oneline --abbrev-commit
+
+#--- config master email in git bash 
+git config --global user.email --> shows which email is configured same will be considered in GitHub desktop
+git config --global user.email "" --> configures the mention email to global cres
+
+
+
+
+#==================================================================================================
+To view .git folder activate show hidden files,folders in windows
+controlPanel->Appearance and Personalization->File Explorer Option->Show Hidden Files and Folders
+->View tab->Show hidden files,folders and drives
+#==================================================================================================
+
+
+#-------------------------------------------------------------
+Removing Branch
+----------------
+Note:-(We cannot delete the current checkedout branch)
+
+git branch -D <localbranchName>
+git push origin --delete <remotebranchName>
+
+Delete Entire Repo
+------------------
+rm -rf .git --> to delete local repo
+git remote rm <remotereponame>
+
+
+
